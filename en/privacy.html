@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Mirra</title>
+<meta name="description" content="Privacy policy for the Mirra website and a summary of how the Mirra app processes data. Controller: Xaion Technologies GmbH.">
+<link rel="canonical" href="https://muratpwg99-bot.github.io/mirra-app/en/privacy.html">
+<link rel="alternate" hreflang="de" href="https://muratpwg99-bot.github.io/mirra-app/datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://muratpwg99-bot.github.io/mirra-app/en/privacy.html">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mirra">
+<meta property="og:title" content="Privacy Policy – Mirra">
+<meta property="og:description" content="Privacy for the Mirra website and the Mirra app.">
+<meta property="og:url" content="https://muratpwg99-bot.github.io/mirra-app/en/privacy.html">
+<meta property="og:image" content="https://muratpwg99-bot.github.io/mirra-app/assets/img/og.jpg">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Mirra home"><img src="../assets/img/favicon.png" width="30" height="30" alt="">MIRRA</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="hide-sm" href="./#how">How it works</a>
+      <a class="hide-sm" href="./#features">Features</a>
+      <a href="./#faq">FAQ</a>
+      <a class="lang" href="../datenschutz.html" lang="de" hreflang="de">Deutsch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap prose">
+  <p class="meta">Last updated: 13 December 2026. The German version (<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>) is the binding one; this is a courtesy translation.</p>
+  <h1>Privacy Policy</h1>
+  <p>This policy covers the website <strong>muratpwg99-bot.github.io/mirra-app</strong> (Part 1) and summarises how the iOS app "Mirra" processes data (Part 2). The app's full privacy notice is also available inside the app.</p>
+
+  <h2>Controller</h2>
+  <address>
+    <strong>Xaion Technologies GmbH</strong><br>
+    Opernplatz 14, 60313 Frankfurt am Main, Germany<br>
+    Managing director: Murat Bayindir<br>
+    Email: <a href="mailto:mb@xaion.io">mb@xaion.io</a>
+  </address>
+  <p>No data protection officer has been appointed, as the legal requirements for one are not met.</p>
+
+  <h2>Part 1: This website</h2>
+
+  <h3>Hosting (GitHub Pages)</h3>
+  <p>This is a static website served by GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (in Europe: GitHub B.V., Netherlands). When you open the site, GitHub processes technically necessary connection data in server logs, in particular your IP address, date and time, the page requested, browser type and referring page. GitHub uses this data to provide and secure the service. We have no access to these logs.</p>
+  <p>The legal basis is our legitimate interest in operating the website securely and efficiently (Art. 6(1)(f) GDPR). GitHub is certified under the EU-US Data Privacy Framework. Details: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>.</p>
+
+  <h3>No cookies, no tracking</h3>
+  <p>This website sets no cookies, uses no analytics, no ad networks, no social media plugins, and loads no fonts or scripts from external servers. All content (HTML, CSS, images) is delivered solely from the hosting server.</p>
+
+  <h3>Contact by email</h3>
+  <p>If you email us, we process your email address and the content of your message in order to answer your request (Art. 6(1)(b) or (f) GDPR). We delete the correspondence once it is no longer needed and no statutory retention obligations apply.</p>
+
+  <h3>Links to other websites</h3>
+  <p>This website links to external sites (e.g. GitHub, Apple, the European Commission). Their operators are responsible for their content and data processing.</p>
+
+  <h2 id="app">Part 2: The Mirra app (summary)</h2>
+  <p>Mirra takes a photo of you and the image of a garment from an online shop and generates an AI image of you wearing that garment. The app is intended for people aged 18 and over; during setup you confirm that you only use photos of yourself.</p>
+
+  <h3>Data on your device</h3>
+  <p>Your photos, product images with their shop link, fit wishes, your optional body profile and the finished try-ons are stored only on your iPhone (protected app storage). There are no user accounts, no login and no cloud sync by us. In Settings you can delete your stored photo or all local data; deleting the app also removes all local data.</p>
+
+  <h3>What is sent to our server for a try-on</h3>
+  <p>For a try-on, the app sends to our server (running on Cloudflare Workers, Cloudflare, Inc., USA, with a global network including the EU):</p>
+  <ul>
+    <li>your photo, downsized and stripped of metadata (the app removes EXIF data such as location and camera before sending; the server removes it again),</li>
+    <li>the product image from the product page of your link or your screenshot and, if available, the product name, but not the link itself,</li>
+    <li>your optional wish text (e.g. "size M, looser"),</li>
+    <li>a random installation ID (see daily limit).</li>
+  </ul>
+  <p>Our server forwards photo, product image and text to OpenAI (OpenAI Image API; OpenAI, L.L.C., USA, or OpenAI Ireland Ltd.) to generate the try-on image and returns the result to the app. We do not store photos, product images, texts or results beyond processing the individual request and do not log image content, links or texts. OpenAI processes the data under its API terms (no use for training; retention of up to 30 days for abuse detection), including in the USA. For abuse detection OpenAI receives a hashed form of the installation ID from which your device cannot be identified. As the host, Cloudflare processes connection data such as the IP address for technical reasons.</p>
+  <p>The legal basis is fulfilling your request (Art. 6(1)(b) GDPR). Transfers to the USA rely on the EU-US Data Privacy Framework or the respective provider's EU Standard Contractual Clauses.</p>
+
+  <h3>Product links</h3>
+  <p>When you paste a shop link or hand it to Mirra via the share sheet, your iPhone opens exactly that one product page directly at the shop (like your browser, with the device's normal identifier plus the app name) and downloads the product image. The link and the page are not sent to our server. We do not bypass access blocks or bot checks; if a shop refuses to load, the app offers the screenshot route. The shop's own privacy notice applies to its processing.</p>
+
+  <h3 id="affiliate">Affiliate links</h3>
+  <p>Links from the app to the shop ("Zum Shop", "Zum Artikel") may be affiliate links. In that case your click is routed to the shop through an affiliate network. We work with the network Sovrn Commerce (Sovrn Holdings, Inc., Boulder, Colorado, USA). On click, the network technically processes your IP address, browser/device identifier, timestamp and destination URL and may, depending on the shop, set a cookie to attribute a purchase to a click. Mirra transmits no photos, try-ons or profile data in the process. We receive only aggregated figures from the network (clicks, commissions), no data that would let us identify you. The price in the shop stays the same for you. The legal basis is our legitimate interest in funding the free app (Art. 6(1)(f) GDPR). Network privacy policy: <a href="https://www.sovrn.com/privacy-policy/" rel="noopener">sovrn.com/privacy-policy</a>. More under <a href="transparency.html">How we make money</a>.</p>
+
+  <h3>Daily limit</h3>
+  <p>To keep costs bounded there is a daily limit per installation. For this, the app generates a random installation ID on first launch (not derived from the device or Apple ID). On the server we store only a counter per installation ID and day plus a total counter per day; entries are deleted automatically after two days.</p>
+
+  <h3>Saving and sharing photos</h3>
+  <p>"Save to Photos" writes the result to your photo library (write access only; the app does not read your library). "Share" uses the iOS share sheet; what you send with it is up to you.</p>
+
+  <h3>No tracking, no ads</h3>
+  <p>The app contains no tracking, no analytics SDKs and no advertising. Data is not linked to your identity. We receive TestFlight feedback (screenshots, crash reports) via Apple only if you actively send it.</p>
+
+  <h2>Your rights</h2>
+  <p>You have the rights of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection to processing based on legitimate interests (Art. 21). Since we store no content in the app, there is usually nothing for us to rectify or erase. Requests to <a href="mailto:mb@xaion.io">mb@xaion.io</a>.</p>
+  <p>You may also lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit), Gustav-Stresemann-Ring 1, 65189 Wiesbaden, Germany, <a href="https://datenschutz.hessen.de/" rel="noopener">datenschutz.hessen.de</a>.</p>
+
+  <h2>Changes</h2>
+  <p>We update this policy when the app or the website changes. The current version is always available on this page.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="../impressum.html" lang="de">Impressum (Legal notice)</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="transparency.html">Transparency</a>
+      <a href="mailto:mb@xaion.io">Contact</a>
+      <a href="../datenschutz.html" lang="de">Deutsch</a>
+    </nav>
+    <span>© 2026 Xaion Technologies GmbH</span>
+  </div>
+</footer>
+</body>
+</html>
