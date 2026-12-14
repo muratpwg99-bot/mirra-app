@@ -1,6 +1,6 @@
 # Mirra website
 
-Static product website for the iOS app Mirra (virtual try-on), published via GitHub Pages at https://muratpwg99-bot.github.io/mirra-app/.
+Static product website for the iOS app Mirra (virtual try-on), published via GitHub Pages at https://mirra-app.xyz/.
 
 Plain HTML/CSS, no JavaScript, no cookies, no external assets. Pages: German home, English home (`en/`), Impressum, Datenschutz / Privacy, Transparenz / Transparency.
 
