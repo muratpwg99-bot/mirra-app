@@ -105,8 +105,6 @@ h1 {
   .shots { grid-template-columns: 1fr; gap: 28px; }
   .shot .phone { width: min(70%, 240px); }
 }
-.fineprint { color: var(--muted); font-size: 13px; margin: 28px 0 0; max-width: 70ch; }
-.fineprint a { color: var(--ink-soft); }
 
 /* Final CTA */
 .cta-final { text-align: center; padding: 64px 0 72px; }
@@ -153,14 +151,6 @@ section.alt .feature { background: var(--paper); }
 }
 .notice strong { color: var(--ink); }
 
-.faq { display: grid; gap: 10px; max-width: 760px; }
-.faq details { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 18px; }
-section.alt .faq details { background: var(--paper); }
-.faq summary { font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; color: var(--muted); font-weight: 700; }
-.faq details[open] summary::after { content: "–"; }
-.faq details p { margin: 10px 0 0; color: var(--ink-soft); font-size: 16px; }
 
 /* Prose pages */
 .prose { max-width: 720px; padding: 40px 0 24px; }
@@ -181,7 +171,7 @@ section.alt .faq details { background: var(--paper); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .site-footer a { color: var(--ink-soft); text-decoration: none; }
 .site-footer a:hover { color: var(--ink); text-decoration: underline; }
-.site-footer .legal-line { width: 100%; font-size: 13px; }
+.site-footer nav span { font-size: 13px; }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 12px; top: 12px; background: var(--lime); padding: 8px 12px; border-radius: 8px; z-index: 20; }
