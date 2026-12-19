@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mirra – Try it on before you order</title>
-<meta name="description" content="Mirra is an iOS app for virtual try-on: paste a product link from a shop, see the piece on your own photo or on one of Mirra's AI models, then order in the shop. Currently in closed beta.">
+<meta name="description" content="Mirra shows you clothes from your favourite shops on yourself before you order. Fewer bad buys, fewer returns. iOS app, now in beta.">
 <link rel="canonical" href="https://mirra-app.xyz/en/">
 <link rel="alternate" hreflang="de" href="https://mirra-app.xyz/">
 <link rel="alternate" hreflang="en" href="https://mirra-app.xyz/en/">
@@ -13,15 +13,23 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mirra">
 <meta property="og:title" content="Mirra – Try it on before you order">
-<meta property="og:description" content="Paste a shop link, see the piece on your photo, then order. iOS app, currently in closed beta.">
+<meta property="og:description" content="See clothes from your favourite shops on yourself before you order. Fewer bad buys, fewer returns.">
 <meta property="og:url" content="https://mirra-app.xyz/en/">
 <meta property="og:image" content="https://mirra-app.xyz/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mirra – Try it on before you order">
+<meta name="twitter:description" content="See clothes from your favourite shops on yourself before you order.">
+<meta name="twitter:image" content="https://mirra-app.xyz/assets/img/og.jpg">
 <meta name="theme-color" content="#f7f7f4">
+<link rel="preload" as="image" href="../assets/img/artikel.webp">
 <link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Mirra","operatingSystem":"iOS","applicationCategory":"LifestyleApplication","description":"Virtual try-on: see clothes from online shops on yourself before you order.","url":"https://mirra-app.xyz/en/","author":{"@type":"Organization","name":"Xaion Technologies GmbH"}}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,8 +37,8 @@
   <div class="wrap">
     <a class="brand" href="./" aria-label="Mirra home"><img src="../assets/img/favicon.png" width="30" height="30" alt="">MIRRA</a>
     <nav class="nav" aria-label="Main navigation">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#why">Why Mirra</a>
+      <a class="hide-sm" href="#app">The app</a>
       <a href="#faq">FAQ</a>
       <a class="lang" href="../" lang="de" hreflang="de">Deutsch</a>
     </nav>
@@ -41,95 +49,65 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow"><span class="dot"></span>iOS app · closed beta</span>
+        <span class="eyebrow"><span class="dot"></span>iOS app · beta</span>
         <h1>Try it on <span class="mark">before</span> you order.</h1>
-        <p class="lead">Copy the link to a piece from the shop, paste it into Mirra, and see it on your own photo. Looks good? Then head over to the shop.</p>
+        <p class="lead">See the piece from the shop on yourself, not on a model. Then order only what really fits.</p>
         <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:mb@xaion.io?subject=Mirra%20Beta">Request beta access</a>
           <span class="btn btn-disabled" aria-disabled="true">Coming soon to the App Store</span>
-          <a class="btn btn-ghost" href="mailto:mb@xaion.io?subject=Mirra%20Beta">Request beta access</a>
         </div>
-        <p class="beta-note">Mirra is currently a closed beta on TestFlight. No account, no tracking, your photos stay on your iPhone.</p>
+        <p class="beta-note">Mirra runs as a beta on TestFlight. No account, no tracking. The app is currently in German.</p>
       </div>
       <div class="phone-stack" aria-hidden="true">
-        <div class="phone back"><img src="../assets/img/home.webp" width="640" height="1391" alt="" loading="eager"></div>
-        <div class="phone"><img src="../assets/img/result.webp" width="640" height="1391" alt="" loading="eager"></div>
+        <div class="phone back"><img src="../assets/img/start.webp" width="600" height="1304" alt="" loading="eager" fetchpriority="low"></div>
+        <div class="phone"><img src="../assets/img/artikel.webp" width="600" height="1304" alt="" loading="eager" fetchpriority="high"></div>
       </div>
     </div>
   </section>
 
-  <section id="how" class="alt">
+  <section id="why" class="alt">
     <div class="wrap">
-      <h2>How it works</h2>
-      <p class="sub">Three steps, no sign-up. Everything you enter stays on your device; only the try-on itself is computed on a server.</p>
+      <h2>Why Mirra</h2>
+      <p class="sub">Online shopping has one problem: you only find out at home whether it suits you. Mirra shows you first.</p>
       <div class="steps">
         <article class="step">
           <span class="num">1</span>
-          <h3>Your photo</h3>
-          <p>Full body, front-facing, good light. Camera or library. Mirra keeps your last photo on the iPhone, so the next try-on only needs a link.</p>
+          <h3>On you, not on a model</h3>
+          <p>One photo of you is enough. Mirra shows you the hoodie, jacket or jeans on your body, in your posture, in your light.</p>
         </article>
         <article class="step">
           <span class="num">2</span>
-          <h3>The link</h3>
-          <p>Copy the product link from the shop and paste it in. Mirra fetches the product image straight from the product page. If a shop blocks it, use a screenshot.</p>
+          <h3>Your shops, one tap</h3>
+          <p>Browse shops and second-hand finds inside Mirra, or bring your own piece via link. Trying it on is one tap.</p>
         </article>
         <article class="step">
           <span class="num">3</span>
-          <h3>Wear it</h3>
-          <p>The AI puts the piece on you. Before/after slider, 360° view, zoom. Like it? One tap takes you back to the article in the shop.</p>
+          <h3>Fewer returns</h3>
+          <p>Order only what you like, directly in the shop as always. Fewer parcels going back, less money on hold.</p>
         </article>
       </div>
-      <p class="notice"><strong>Transparency:</strong> links to shops inside Mirra may be affiliate links. If you buy through one, we may receive a commission. The price you pay stays the same. <a href="transparency.html">Read more</a></p>
     </div>
   </section>
 
-  <section id="features">
+  <section id="app">
     <div class="wrap">
-      <h2>What Mirra does</h2>
-      <p class="sub">Your photo is the stage. Everything else is a thin panel around it. The app's interface is currently in German.</p>
-      <div class="features">
-        <article class="feature">
-          <figure><img src="../assets/img/link.webp" width="640" height="1391" alt="Mirra recognises a pasted product link and shows the piece as a hang tag next to your photo" loading="lazy"></figure>
-          <div class="body">
-            <h3>Paste a link, wear the piece</h3>
-            <p>Mirra reads image, title, price and sizes from the product page. Optionally tell it how you want to wear it: size M, looser, open.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <figure><img src="../assets/img/look.webp" width="640" height="1391" alt="A look made of three pieces on one photo, with a before/after slider" loading="lazy"></figure>
-          <div class="body">
-            <h3>Looks from several pieces</h3>
-            <p>Jacket, trousers, cap: several links at once, one picture. Or piece by piece, using the pieces you have already tried on.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <figure><img src="../assets/img/compare.webp" width="640" height="1391" alt="A-or-B comparison of two try-ons side by side" loading="lazy"></figure>
-          <div class="body">
-            <h3>A or B?</h3>
-            <p>Two to four try-ons side by side, mark a favourite, share as one image. All on your device, no account.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <figure><img src="../assets/img/360.webp" width="640" height="1391" alt="360-degree view of a try-on, seen from a front angle" loading="lazy"></figure>
-          <div class="body">
-            <h3>360° and zoom</h3>
-            <p>Front, angled, side, back. Drag to turn, pinch to zoom. Whatever the shop photo does not show is estimated by the AI, and Mirra says so.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <figure><img src="../assets/img/result.webp" width="640" height="1391" alt="Try-on result with before/after slider, share button and a button to open the shop" loading="lazy"></figure>
-          <div class="body">
-            <h3>To the shop, if it fits</h3>
-            <p>Mirra sells nothing. The button takes you to the article in the shop, where you order as usual.</p>
-          </div>
-        </article>
-        <article class="feature wide">
-          <figure><img src="../assets/img/models.webp" width="1200" height="450" alt="Four AI-generated Mirra models wearing a white T-shirt and jeans" loading="lazy"></figure>
-          <div class="body">
-            <h3>Or on a model</h3>
-            <p>No photo of yourself at hand? Then Mirra shows the piece on one of its AI-generated models. Not a real person, not a shop model.</p>
-          </div>
-        </article>
+      <h2>A look inside the app</h2>
+      <p class="sub">Clean, fast, to the point. Your photo takes centre stage, everything else stays out of the way.</p>
+      <div class="shots">
+        <figure class="shot">
+          <div class="phone"><img src="../assets/img/suche.webp" width="600" height="1304" alt="Mirra Discover screen: search for hoodie with two results and a bestseller tag" loading="lazy"></div>
+          <figcaption><strong>Discover</strong>Search, browse, find bestsellers.</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone"><img src="../assets/img/shop.webp" width="600" height="1304" alt="Mirra shop screen: one shop's selection with filters for women and men" loading="lazy"></div>
+          <figcaption><strong>Shop by shop</strong>Current pieces, sorted by women and men.</figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone"><img src="../assets/img/secondhand.webp" width="600" height="1304" alt="Mirra article screen: second-hand jacket with the buttons View and Try on" loading="lazy"></div>
+          <figcaption><strong>Second-hand too</strong>Try on one-offs before they are gone.</figcaption>
+        </figure>
       </div>
+      <p class="fineprint">Try-on images are AI visualisations and may differ from the real article. Shop links in Mirra may be affiliate links; your price stays the same. <a href="transparency.html">Read more</a></p>
     </div>
   </section>
 
@@ -139,29 +117,29 @@
       <div class="faq">
         <details>
           <summary>Is Mirra on the App Store yet?</summary>
-          <p>Not yet. Mirra is currently a closed beta on TestFlight. If you want to test it, send us a short email.</p>
+          <p>Not yet. Mirra runs as a beta on TestFlight. Send us a short <a href="mailto:mb@xaion.io?subject=Mirra%20Beta">email</a> and you will get an invite.</p>
+        </details>
+        <details>
+          <summary>Does the piece really look like that?</summary>
+          <p>The try-on is an AI visualisation on your photo. It shows you style, cut and colour very close to the original, but details may differ from the real article.</p>
         </details>
         <details>
           <summary>What happens to my photo?</summary>
-          <p>It stays on your iPhone. For a try-on, a downsized copy without metadata goes to our server, which passes it to OpenAI for image generation. We do not store photos or results. Details in the <a href="privacy.html">privacy policy</a>.</p>
-        </details>
-        <details>
-          <summary>Which shops does it work with?</summary>
-          <p>Most online shops with a normal product page. Mirra has no partnerships with shops and does not bypass any blocks. If a shop refuses to load, the app offers the screenshot route.</p>
-        </details>
-        <details>
-          <summary>Does Mirra sell clothes?</summary>
-          <p>No. You always order directly in the shop. Links there may be affiliate links, see <a href="transparency.html">How we make money</a>.</p>
-        </details>
-        <details>
-          <summary>Is the result a real fitting?</summary>
-          <p>No, it is an AI image. Fit, colour and fabric can differ from the real article. Mirra only shows sizes the way the shop lists them.</p>
+          <p>We use your photo only for your try-on and do not store it. No account, no tracking. Everything else is in the <a href="privacy.html">privacy policy</a>.</p>
         </details>
         <details>
           <summary>What does Mirra cost?</summary>
-          <p>Nothing during the beta. There is a daily limit of try-ons per installation to keep costs manageable.</p>
+          <p>Getting started is free, the first try-ons are on us. After that there are Mirra Plus and Mirra Pro directly in the app.</p>
         </details>
       </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap">
+      <h2>Ready for the beta?</h2>
+      <p class="sub">A short email is all it takes. We send you the TestFlight link.</p>
+      <a class="btn btn-primary" href="mailto:mb@xaion.io?subject=Mirra%20Beta">Request beta access</a>
     </div>
   </section>
 </main>
@@ -176,7 +154,7 @@
       <a href="../" lang="de">Deutsch</a>
     </nav>
     <span>© 2026 Xaion Technologies GmbH</span>
-    <span class="legal-line">Mirra is an app by Xaion Technologies GmbH, Frankfurt am Main, Germany. All try-on images are AI-generated. Apple, iPhone, App Store and TestFlight are trademarks of Apple Inc.</span>
+    <span class="legal-line">Mirra is an app by Xaion Technologies GmbH, Frankfurt am Main, Germany. Try-on images are AI visualisations. Apple, iPhone, App Store and TestFlight are trademarks of Apple Inc. Shops and brands shown belong to their respective owners.</span>
   </div>
 </footer>
 </body>

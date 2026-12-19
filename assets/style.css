@@ -79,11 +79,39 @@ h1 {
 .btn-disabled { background: var(--card); color: var(--muted); border-color: var(--line); cursor: default; }
 .beta-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
 
-.phone-stack { position: relative; display: flex; justify-content: center; gap: 16px; }
-.phone { width: min(46%, 250px); border-radius: 28px; overflow: hidden; border: 1px solid var(--line); background: var(--card); box-shadow: 0 24px 60px rgba(17, 18, 16, 0.12); }
-.phone img { width: 100%; height: auto; }
-.phone.back { transform: translateY(36px); }
-@media (max-width: 860px) { .phone { width: min(46%, 220px); } }
+.phone-stack { position: relative; display: flex; justify-content: center; gap: 18px; }
+
+/* iPhone frame around real app screenshots */
+.phone {
+  position: relative; width: min(46%, 250px); flex: none;
+  padding: 10px; border-radius: 46px; background: #141513;
+  box-shadow: 0 30px 70px rgba(17, 18, 16, 0.22), inset 0 0 0 2px #2b2c29;
+}
+.phone::before {
+  content: ""; position: absolute; left: 50%; top: 22px; transform: translateX(-50%);
+  width: 26%; height: 4.2%; border-radius: 999px; background: #0c0d0b; z-index: 2;
+}
+.phone img { width: 100%; height: auto; border-radius: 36px; display: block; background: var(--paper); }
+.phone.back { transform: translateY(40px) rotate(-3deg); }
+@media (max-width: 860px) { .phone { width: min(46%, 220px); padding: 8px; border-radius: 40px; } .phone img { border-radius: 32px; } .phone::before { top: 18px; } }
+
+/* Screenshot row */
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; }
+.shot { margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.shot .phone { width: min(100%, 260px); margin: 0 auto 16px; }
+.shot figcaption { color: var(--ink-soft); font-size: 15px; max-width: 28ch; }
+.shot figcaption strong { display: block; color: var(--ink); font-size: 17px; margin-bottom: 2px; }
+@media (max-width: 760px) {
+  .shots { grid-template-columns: 1fr; gap: 28px; }
+  .shot .phone { width: min(70%, 240px); }
+}
+.fineprint { color: var(--muted); font-size: 13px; margin: 28px 0 0; max-width: 70ch; }
+.fineprint a { color: var(--ink-soft); }
+
+/* Final CTA */
+.cta-final { text-align: center; padding: 64px 0 72px; }
+.cta-final .sub { margin-inline: auto; }
+.cta-final .btn { font-size: 17px; padding: 16px 26px; }
 
 /* Sections */
 section { padding: 48px 0; }

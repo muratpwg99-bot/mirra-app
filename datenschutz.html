@@ -26,8 +26,8 @@
   <div class="wrap">
     <a class="brand" href="./" aria-label="Mirra Startseite"><img src="assets/img/favicon.png" width="30" height="30" alt="">MIRRA</a>
     <nav class="nav" aria-label="Hauptnavigation">
-      <a class="hide-sm" href="./#so-gehts">So geht's</a>
-      <a class="hide-sm" href="./#features">Features</a>
+      <a class="hide-sm" href="./#vorteile">Warum Mirra</a>
+      <a class="hide-sm" href="./#app">Die App</a>
       <a href="./#faq">FAQ</a>
       <a class="lang" href="en/privacy.html" lang="en" hreflang="en">English</a>
     </nav>
@@ -35,7 +35,7 @@
 </header>
 
 <main id="main" class="wrap prose">
-  <p class="meta">Stand: 13. Dezember 2026</p>
+  <p class="meta">Stand: 19. Dezember 2026</p>
   <h1>Datenschutzerklärung</h1>
   <p>Diese Erklärung gilt für die Website <strong>mirra-app.xyz</strong> (Teil 1) und fasst zusammen, wie die iOS-App „Mirra“ Daten verarbeitet (Teil 2). Die ausführlichen Datenschutzhinweise der App findest du zusätzlich in der App selbst.</p>
 
@@ -73,21 +73,24 @@
   <p>Für eine Anprobe sendet die App an unseren Server (betrieben auf Cloudflare Workers, Cloudflare, Inc., USA, mit weltweitem Netz inkl. EU):</p>
   <ul>
     <li>dein Foto, verkleinert und ohne Metadaten (EXIF-Daten wie Standort und Kamera entfernt die App vor dem Senden, der Server zusätzlich),</li>
-    <li>das Artikelbild von der Produktseite deines Links oder deinen Screenshot und, falls vorhanden, den Artikelnamen, nicht aber den Link selbst,</li>
+    <li>das Artikelbild (oder deinen Screenshot) und, falls vorhanden, den Artikelnamen, nicht aber den Link selbst,</li>
     <li>deinen optionalen Wunschtext (z. B. „in Größe M, lockerer“),</li>
-    <li>eine zufällige Installations-ID (siehe Tageslimit).</li>
+    <li>eine zufällige Installations-ID (siehe Nutzungslimit).</li>
   </ul>
   <p>Unser Server leitet Foto, Artikelbild und Text an OpenAI (OpenAI Image API; OpenAI, L.L.C., USA, bzw. OpenAI Ireland Ltd.) weiter, um das Anprobe-Bild zu erzeugen, und gibt das Ergebnis an die App zurück. Wir speichern Fotos, Artikelbilder, Texte und Ergebnisse nicht über die Verarbeitung der jeweiligen Anfrage hinaus und protokollieren keine Bildinhalte, Links oder Texte. OpenAI verarbeitet die Daten nach seinen API-Bedingungen (keine Nutzung zum Training; Aufbewahrung bis zu 30 Tage zur Missbrauchserkennung), auch in den USA. Zur Missbrauchserkennung erhält OpenAI eine gehashte Form der Installations-ID, aus der sich dein Gerät nicht ermitteln lässt. Cloudflare verarbeitet als Hoster technisch bedingt Verbindungsdaten wie die IP-Adresse.</p>
   <p>Rechtsgrundlage ist die Erfüllung deiner Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Übermittlungen in die USA stützen sich auf das EU-US Data Privacy Framework bzw. die EU-Standardvertragsklauseln der jeweiligen Anbieter.</p>
 
   <h3>Produktlinks</h3>
-  <p>Wenn du einen Shop-Link einfügst oder über das Teilen-Menü an Mirra gibst, ruft dein iPhone genau diese eine Produktseite direkt beim Shop auf (wie dein Browser, mit der normalen Kennung des Geräts plus dem App-Namen) und lädt das Produktbild herunter. Der Link und die Seite gehen nicht an unseren Server. Wir umgehen keine Zugangssperren oder Bot-Prüfungen; lässt ein Shop das Laden nicht zu, bietet die App den Screenshot-Weg an. Für die Datenverarbeitung durch den jeweiligen Shop gelten dessen Hinweise.</p>
+  <p>Wenn du einen Shop-Link einfügst, über das Teilen-Menü an Mirra gibst oder einen Artikel im Bereich „Entdecken“ öffnest, ruft dein iPhone die jeweilige Produktseite direkt beim Shop auf, so wie dein Browser es tun würde. Der Link und die Seite gehen nicht an unseren Server. Für die Datenverarbeitung durch den jeweiligen Shop gelten dessen Hinweise.</p>
 
   <h3 id="affiliate">Affiliate-Links</h3>
-  <p>Links aus der App zum Shop („Zum Shop“, „Zum Artikel“) können Affiliate-Links sein. Dann wird dein Aufruf über ein Affiliate-Netzwerk zum Shop geleitet. Wir arbeiten dafür mit dem Netzwerk Sovrn Commerce (Sovrn Holdings, Inc., Boulder, Colorado, USA). Das Netzwerk verarbeitet beim Klick technisch bedingt deine IP-Adresse, Browser-/Gerätekennung, Zeitpunkt und Ziel-URL und kann, je nach Shop, ein Cookie setzen, um einen Kauf einem Klick zuzuordnen. Mirra übermittelt dabei keine Fotos, Anproben oder Profildaten. Wir erhalten vom Netzwerk nur aggregierte Angaben (Klicks, Provisionen), keine Daten, mit denen wir dich identifizieren könnten. Der Preis im Shop bleibt für dich gleich. Rechtsgrundlage ist unser berechtigtes Interesse an der Finanzierung der kostenlosen App (Art. 6 Abs. 1 lit. f DSGVO). Datenschutzhinweise des Netzwerks: <a href="https://www.sovrn.com/privacy-policy/" rel="noopener">sovrn.com/privacy-policy</a>. Mehr dazu unter <a href="transparenz.html">So verdienen wir Geld</a>.</p>
+  <p>Links aus der App zum Shop („Zum Shop“, „Kaufen“, „Ansehen“) können Affiliate-Links sein. Dann wird dein Aufruf über ein Affiliate-Netzwerk zum Shop geleitet. Wir arbeiten dafür mit dem Netzwerk Sovrn Commerce (Sovrn Holdings, Inc., Boulder, Colorado, USA). Das Netzwerk verarbeitet beim Klick technisch bedingt deine IP-Adresse, Browser-/Gerätekennung, Zeitpunkt und Ziel-URL und kann, je nach Shop, ein Cookie setzen, um einen Kauf einem Klick zuzuordnen. Mirra übermittelt dabei keine Fotos, Anproben oder Profildaten. Wir erhalten vom Netzwerk nur aggregierte Angaben (Klicks, Provisionen), keine Daten, mit denen wir dich identifizieren könnten. Der Preis im Shop bleibt für dich gleich. Rechtsgrundlage ist unser berechtigtes Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO). Datenschutzhinweise des Netzwerks: <a href="https://www.sovrn.com/privacy-policy/" rel="noopener">sovrn.com/privacy-policy</a>. Mehr dazu unter <a href="transparenz.html">Transparenz</a>.</p>
 
-  <h3>Tageslimit</h3>
-  <p>Damit die Kosten begrenzt bleiben, gibt es ein Tageslimit pro Installation. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet). Auf dem Server speichern wir nur einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; die Einträge werden nach zwei Tagen automatisch gelöscht.</p>
+  <h3>Nutzungslimit und Installations-ID</h3>
+  <p>Die Zahl der Anproben pro Installation ist begrenzt. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet). Auf dem Server speichern wir nur einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; die Einträge werden nach zwei Tagen automatisch gelöscht.</p>
+
+  <h3>Käufe in der App</h3>
+  <p>Abos (Mirra Plus, Mirra Pro) und Credit-Pakete kaufst du über den App Store. Die Zahlung wickelt Apple ab (Apple Distribution International Ltd., Irland, bzw. Apple Inc., USA); es gelten die Datenschutzhinweise von Apple. Wir erhalten keine Zahlungsdaten. Um dein Guthaben gutzuschreiben, prüfen wir Kaufbelege über die Schnittstellen von Apple und speichern die zugehörige Apple-Transaktionskennung zusammen mit deiner Installations-ID. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</p>
 
   <h3>Fotos sichern und teilen</h3>
   <p>„In Fotos sichern“ legt das Ergebnis in deiner Fotomediathek ab (nur Schreibzugriff, die App liest deine Mediathek nicht). „Teilen“ nutzt das iOS-Teilen-Menü; was du damit versendest, liegt bei dir.</p>
