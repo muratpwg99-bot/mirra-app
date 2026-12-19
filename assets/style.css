@@ -78,6 +78,8 @@ h1 {
 .btn-ghost:hover { border-color: var(--ink); }
 .btn-disabled { background: var(--card); color: var(--muted); border-color: var(--line); cursor: default; }
 .beta-note { font-size: 14px; color: var(--muted); margin-top: 14px; }
+.trust { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--ink-soft); }
+.trust li::before { content: "\2713"; color: var(--lime-deep); font-weight: 700; margin-right: 6px; }
 
 .phone-stack { position: relative; display: flex; justify-content: center; gap: 18px; }
 
