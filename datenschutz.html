@@ -34,7 +34,7 @@
 </header>
 
 <main id="main" class="wrap prose">
-  <p class="meta">Stand: 19. Dezember 2026</p>
+  <p class="meta">Stand: 21. Dezember 2026</p>
   <h1>Datenschutzerklärung</h1>
   <p>Diese Erklärung gilt für die Website <strong>mirra-app.xyz</strong> (Teil 1) und fasst zusammen, wie die iOS-App „Mirra“ Daten verarbeitet (Teil 2). Die ausführlichen Datenschutzhinweise der App findest du zusätzlich in der App selbst.</p>
 
@@ -66,7 +66,7 @@
   <p>Mirra erzeugt aus einem Foto von dir und dem Bild eines Kleidungsstücks aus einem Online-Shop ein Bild, auf dem du das Kleidungsstück trägst. Die App ist für Personen ab 18 Jahren gedacht; du bestätigst beim Einrichten, dass du nur Fotos von dir selbst verwendest.</p>
 
   <h3>Daten auf deinem Gerät</h3>
-  <p>Deine Fotos, Artikelbilder mit Shop-Link, Wünsche zur Passform, dein optionales Körperprofil und die fertigen Anproben werden nur auf deinem iPhone gespeichert (geschützter App-Speicher). Es gibt keine Benutzerkonten, keinen Login und keine Cloud-Synchronisierung durch uns. Unter Einstellungen kannst du dein gespeichertes Foto oder alle lokalen Daten löschen; das Löschen der App entfernt ebenfalls alle lokalen Daten.</p>
+  <p>Deine Fotos, Artikelbilder mit Shop-Link, Wünsche zur Passform, dein optionales Körperprofil und die fertigen Anproben werden nur auf deinem iPhone gespeichert (geschützter App-Speicher). Es gibt keine Benutzerkonten, keinen Login und keine Cloud-Synchronisierung durch uns. Diese Daten sind vom iCloud- und Geräte-Backup ausgeschlossen. Unter Einstellungen kannst du dein gespeichertes Foto oder alle lokalen Daten löschen; das Löschen der App entfernt ebenfalls alle lokalen Daten, mit Ausnahme der zufälligen Installations-ID im Schlüsselbund (siehe „Nutzungsgrenze und Installations-ID“).</p>
 
   <h3>Was für eine Anprobe an unseren Server geht</h3>
   <p>Für eine Anprobe sendet die App an unseren Server (betrieben auf Cloudflare Workers, Cloudflare, Inc., USA, mit weltweitem Netz inkl. EU):</p>
@@ -76,7 +76,7 @@
     <li>deinen optionalen Wunschtext (z. B. „in Größe M, lockerer“),</li>
     <li>eine zufällige Installations-ID (siehe Nutzungslimit).</li>
   </ul>
-  <p>Unser Server leitet Foto, Artikelbild und Text zur automatisierten Bildverarbeitung an einen Dienstleister weiter, OpenAI (OpenAI, L.L.C., USA, bzw. OpenAI Ireland Ltd.), der daraus das Anprobe-Bild erstellt, und gibt das Ergebnis an die App zurück. Wir speichern Fotos, Artikelbilder, Texte und Ergebnisse nicht über die Verarbeitung der jeweiligen Anfrage hinaus und protokollieren keine Bildinhalte, Links oder Texte. OpenAI verarbeitet die Daten nach seinen API-Bedingungen (keine Nutzung zum Training; Aufbewahrung bis zu 30 Tage zur Missbrauchserkennung), auch in den USA. Zur Missbrauchserkennung erhält OpenAI eine gehashte Form der Installations-ID, aus der sich dein Gerät nicht ermitteln lässt. Cloudflare verarbeitet als Hoster technisch bedingt Verbindungsdaten wie die IP-Adresse.</p>
+  <p>Unser Server leitet Foto, Artikelbild und Text zur automatisierten Bildverarbeitung an einen Dienstleister weiter, OpenAI (OpenAI, L.L.C., USA, bzw. OpenAI Ireland Ltd.), der daraus das Anprobe-Bild erstellt, und gibt das Ergebnis an die App zurück. Dein Foto, die Artikelbilder und deine Texte speichern wir nicht über die Verarbeitung der jeweiligen Anfrage hinaus. Das fertige Ergebnisbild, das dich mit dem Artikel zeigt, bewahren wir bis zu 24 Stunden verschlüsselt auf unserem Server auf (Cloudflare Workers KV). So kann die App es nach einem Verbindungsabbruch erneut abrufen, ohne dass ein weiteres Credit verbraucht wird. Danach wird es automatisch gelöscht. Der Schlüssel ergibt sich aus deiner Installations-ID und einer Auftragskennung, die nur deine App kennt. Bildinhalte, Links oder Texte protokollieren wir nicht. OpenAI verarbeitet die Daten nach seinen API-Bedingungen (keine Nutzung zum Training; Aufbewahrung bis zu 30 Tage zur Missbrauchserkennung), auch in den USA. Zur Missbrauchserkennung erhält OpenAI eine gehashte Form der Installations-ID, aus der sich dein Gerät nicht ermitteln lässt. Cloudflare verarbeitet als Hoster technisch bedingt Verbindungsdaten wie die IP-Adresse.</p>
   <p>Rechtsgrundlage ist die Erfüllung deiner Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Übermittlungen in die USA stützen sich auf das EU-US Data Privacy Framework bzw. die EU-Standardvertragsklauseln der jeweiligen Anbieter.</p>
 
   <h3>Produktlinks</h3>
@@ -86,7 +86,7 @@
   <p>Links aus der App zum Shop („Zum Shop“, „Kaufen“, „Ansehen“) können Affiliate-Links sein. Dann wird dein Aufruf über ein Affiliate-Netzwerk zum Shop geleitet. Wir arbeiten dafür mit dem Netzwerk Sovrn Commerce (Sovrn Holdings, Inc., Boulder, Colorado, USA). Das Netzwerk verarbeitet beim Klick technisch bedingt deine IP-Adresse, Browser-/Gerätekennung, Zeitpunkt und Ziel-URL und kann, je nach Shop, ein Cookie setzen, um einen Kauf einem Klick zuzuordnen. Mirra übermittelt dabei keine Fotos, Anproben oder Profildaten. Wir erhalten vom Netzwerk nur aggregierte Angaben (Klicks, Provisionen), keine Daten, mit denen wir dich identifizieren könnten. Der Preis im Shop bleibt für dich gleich. Rechtsgrundlage ist unser berechtigtes Interesse an der Finanzierung der App (Art. 6 Abs. 1 lit. f DSGVO). Datenschutzhinweise des Netzwerks: <a href="https://www.sovrn.com/privacy-policy/" rel="noopener">sovrn.com/privacy-policy</a>. Siehe auch den <a href="transparenz.html">Affiliate-Hinweis</a>.</p>
 
   <h3>Nutzungslimit und Installations-ID</h3>
-  <p>Die Zahl der Anproben pro Installation ist begrenzt. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet). Auf dem Server speichern wir nur einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; die Einträge werden nach zwei Tagen automatisch gelöscht.</p>
+  <p>Die Zahl der Anproben pro Installation ist begrenzt. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet). Auf dem Server speichern wir einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; diese Einträge werden nach zwei Tagen automatisch gelöscht. Zur Abrechnung speichern wir außerdem dein Guthaben und dessen Buchungen (Abbuchungen und Erstattungen) zu dieser ID. Die Installations-ID liegt im Schlüsselbund (Keychain) deines iPhones, wird nicht mit anderen Geräten synchronisiert und bleibt auch nach dem Löschen der App erhalten, damit gekauftes Guthaben bei einer Neuinstallation nicht verloren geht.</p>
 
   <h3>Käufe in der App</h3>
   <p>Abos (Mirra Plus, Mirra Pro) und Credit-Pakete kaufst du über den App Store. Die Zahlung wickelt Apple ab (Apple Distribution International Ltd., Irland, bzw. Apple Inc., USA); es gelten die Datenschutzhinweise von Apple. Wir erhalten keine Zahlungsdaten. Um dein Guthaben gutzuschreiben, prüfen wir Kaufbelege über die Schnittstellen von Apple und speichern die zugehörige Apple-Transaktionskennung zusammen mit deiner Installations-ID. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).</p>
@@ -98,7 +98,7 @@
   <p>Die App enthält kein Tracking, keine Analyse-SDKs und keine Werbung. Daten werden nicht mit deiner Identität verknüpft. TestFlight-Feedback (Screenshots, Absturzberichte) erhalten wir über Apple nur, wenn du es aktiv sendest.</p>
 
   <h2>Deine Rechte</h2>
-  <p>Du hast gegenüber uns die Rechte auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Basis berechtigter Interessen (Art. 21). Da wir in der App keine Inhalte speichern, gibt es bei uns in der Regel nichts zu berichtigen oder zu löschen. Anfragen an <a href="mailto:mb@xaion.io">mb@xaion.io</a>.</p>
+  <p>Du hast gegenüber uns die Rechte auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Basis berechtigter Interessen (Art. 21). Da wir Inhalte höchstens 24 Stunden speichern (siehe oben), gibt es bei uns in der Regel nichts zu berichtigen oder zu löschen. Anfragen an <a href="mailto:mb@xaion.io">mb@xaion.io</a>.</p>
   <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für uns zuständig ist der Hessische Beauftragte für Datenschutz und Informationsfreiheit, Gustav-Stresemann-Ring 1, 65189 Wiesbaden, <a href="https://datenschutz.hessen.de/" rel="noopener">datenschutz.hessen.de</a>.</p>
 
   <h2>Änderungen</h2>

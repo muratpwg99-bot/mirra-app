@@ -34,7 +34,7 @@
 </header>
 
 <main id="main" class="wrap prose">
-  <p class="meta">Last updated: 19 December 2026. The German version (<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>) is the binding one; this is a courtesy translation.</p>
+  <p class="meta">Last updated: 21 December 2026. The German version (<a href="../datenschutz.html" lang="de">Datenschutzerklärung</a>) is the binding one; this is a courtesy translation.</p>
   <h1>Privacy Policy</h1>
   <p>This policy covers the website <strong>mirra-app.xyz</strong> (Part 1) and summarises how the iOS app "Mirra" processes data (Part 2). The app's full privacy notice is also available inside the app.</p>
 
@@ -66,7 +66,7 @@
   <p>Mirra takes a photo of you and the image of a garment from an online shop and creates an image of you wearing that garment. The app is intended for people aged 18 and over; during setup you confirm that you only use photos of yourself.</p>
 
   <h3>Data on your device</h3>
-  <p>Your photos, product images with their shop link, fit wishes, your optional body profile and the finished try-ons are stored only on your iPhone (protected app storage). There are no user accounts, no login and no cloud sync by us. In Settings you can delete your stored photo or all local data; deleting the app also removes all local data.</p>
+  <p>Your photos, product images with their shop link, fit wishes, your optional body profile and the finished try-ons are stored only on your iPhone (protected app storage). There are no user accounts, no login and no cloud sync by us. This data is excluded from iCloud and device backups. In Settings you can delete your stored photo or all local data; deleting the app also removes all local data, except the random installation ID in the keychain (see “Usage limit and installation ID”).</p>
 
   <h3>What is sent to our server for a try-on</h3>
   <p>For a try-on, the app sends to our server (running on Cloudflare Workers, Cloudflare, Inc., USA, with a global network including the EU):</p>
@@ -76,7 +76,7 @@
     <li>your optional wish text (e.g. "size M, looser"),</li>
     <li>a random installation ID (see usage limit).</li>
   </ul>
-  <p>Our server forwards photo, product image and text for automated image processing to a service provider, OpenAI (OpenAI, L.L.C., USA, or OpenAI Ireland Ltd.), which creates the try-on image from them, and returns the result to the app. We do not store photos, product images, texts or results beyond processing the individual request and do not log image content, links or texts. OpenAI processes the data under its API terms (no use for training; retention of up to 30 days for abuse detection), including in the USA. For abuse detection OpenAI receives a hashed form of the installation ID from which your device cannot be identified. As the host, Cloudflare processes connection data such as the IP address for technical reasons.</p>
+  <p>Our server forwards photo, product image and text for automated image processing to a service provider, OpenAI (OpenAI, L.L.C., USA, or OpenAI Ireland Ltd.), which creates the try-on image from them, and returns the result to the app. We do not store your photo, the product images or your texts beyond processing the individual request. The finished result image, which shows you wearing the item, is kept encrypted on our server for up to 24 hours (Cloudflare Workers KV). This lets the app fetch it again after a dropped connection without using another credit. It is then deleted automatically. The key is derived from your installation ID and a job identifier known only to your app. We do not log image content, links or texts. OpenAI processes the data under its API terms (no use for training; retention of up to 30 days for abuse detection), including in the USA. For abuse detection OpenAI receives a hashed form of the installation ID from which your device cannot be identified. As the host, Cloudflare processes connection data such as the IP address for technical reasons.</p>
   <p>The legal basis is fulfilling your request (Art. 6(1)(b) GDPR). Transfers to the USA rely on the EU-US Data Privacy Framework or the respective provider's EU Standard Contractual Clauses.</p>
 
   <h3>Product links</h3>
@@ -86,7 +86,7 @@
   <p>Links from the app to the shop ("Zum Shop", "Kaufen", "Ansehen") may be affiliate links. In that case your click is routed to the shop through an affiliate network. We work with the network Sovrn Commerce (Sovrn Holdings, Inc., Boulder, Colorado, USA). On click, the network technically processes your IP address, browser/device identifier, timestamp and destination URL and may, depending on the shop, set a cookie to attribute a purchase to a click. Mirra transmits no photos, try-ons or profile data in the process. We receive only aggregated figures from the network (clicks, commissions), no data that would let us identify you. The price in the shop stays the same for you. The legal basis is our legitimate interest in funding the app (Art. 6(1)(f) GDPR). Network privacy policy: <a href="https://www.sovrn.com/privacy-policy/" rel="noopener">sovrn.com/privacy-policy</a>. See also the <a href="transparency.html">affiliate notice</a>.</p>
 
   <h3>Usage limit and installation ID</h3>
-  <p>The number of try-ons per installation is limited. For this, the app generates a random installation ID on first launch (not derived from the device or Apple ID). On the server we store only a counter per installation ID and day plus a total counter per day; entries are deleted automatically after two days.</p>
+  <p>The number of try-ons per installation is limited. For this, the app generates a random installation ID on first launch (not derived from the device or Apple ID). On the server we store a counter per installation ID and day plus a total counter per day; these entries are deleted automatically after two days. For billing we also store your credit balance and its bookings (charges and refunds) under this ID. The installation ID is kept in your iPhone’s keychain, is not synced to other devices, and remains there after the app is deleted, so that purchased credits are not lost when you reinstall.</p>
 
   <h3>In-app purchases</h3>
   <p>Subscriptions (Mirra Plus, Mirra Pro) and credit packs are bought through the App Store. Payment is handled by Apple (Apple Distribution International Ltd., Ireland, or Apple Inc., USA) under Apple's privacy policy. We receive no payment data. To credit your balance, we verify purchase receipts through Apple's interfaces and store the associated Apple transaction identifier together with your installation ID. The legal basis is performance of the contract (Art. 6(1)(b) GDPR).</p>
@@ -98,7 +98,7 @@
   <p>The app contains no tracking, no analytics SDKs and no advertising. Data is not linked to your identity. We receive TestFlight feedback (screenshots, crash reports) via Apple only if you actively send it.</p>
 
   <h2>Your rights</h2>
-  <p>You have the rights of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection to processing based on legitimate interests (Art. 21). Since we store no content in the app, there is usually nothing for us to rectify or erase. Requests to <a href="mailto:mb@xaion.io">mb@xaion.io</a>.</p>
+  <p>You have the rights of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection to processing based on legitimate interests (Art. 21). Since we store content for at most 24 hours (see above), there is usually nothing for us to rectify or erase. Requests to <a href="mailto:mb@xaion.io">mb@xaion.io</a>.</p>
   <p>You may also lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Hessian Commissioner for Data Protection and Freedom of Information (Der Hessische Beauftragte für Datenschutz und Informationsfreiheit), Gustav-Stresemann-Ring 1, 65189 Wiesbaden, Germany, <a href="https://datenschutz.hessen.de/" rel="noopener">datenschutz.hessen.de</a>.</p>
 
   <h2>Changes</h2>
